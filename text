@@ -1,0 +1,6 @@
+VIDEO_PATHS = {
+    'North': 'videos/north.mp4',
+    'South': 'videos/south.mp4',
+    'East': 'videos/east.mp4',
+    'West': 'videos/west.mp4'
+}
